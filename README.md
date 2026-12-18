@@ -1,16 +1,15 @@
-## Hi there 👋
+Hello, my name is Derek Kashola and I am finishing up an AS in Computer Science and my CompTIA trifecta, building toward a career in security operations. I am self-driven to learn hard things by doing. Relocating to the Fort Meade/Baltimore-Washington area within the upcoming year.
 
-<!--
-**derekkashola/derekkashola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Derek Kashola
 
-Here are some ideas to get you started:
+Hello, my name is Derek Kashola and I am finishing up an AS in Computer
+Science and my CompTIA trifecta, building toward a career in security
+operations. I am self-driven to learn hard things by doing. Relocating to
+the Fort Meade/Baltimore-Washington area within the upcoming year.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- **CompTIA:** A+ ✓ · Network+ (in progress) · Security+ next
+- Working through TryHackMe's **SOC Level 1** path, documenting each room as I go
+- Daily-driving **AlmaLinux**; most at home in a terminal
+- Lab notes & write-ups → [soc-lab-notes](https://github.com/derekkashola/soc-lab-notes)
