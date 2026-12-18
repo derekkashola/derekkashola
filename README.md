@@ -1,5 +1,3 @@
-Hello, my name is Derek Kashola and I am finishing up an AS in Computer Science and my CompTIA trifecta, building toward a career in security operations. I am self-driven to learn hard things by doing. Relocating to the Fort Meade/Baltimore-Washington area within the upcoming year.
-
 ## Hi, I'm Derek Kashola
 
 Hello, my name is Derek Kashola and I am finishing up an AS in Computer
